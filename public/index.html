@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Proyecto IoT EAI441</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="titulo">
+      <h1>Proyecto de Cátedra EAI441</h1>
+      <h2>Control de Motor con Sensor Ultrasónico</h2>
+    </div>
+    <img src="img/barcelona.png" class="escudo" alt="Escudo del Barcelona">
+  </header>
+
+  <section class="equipo">
+    <h3>Integrantes del grupo</h3>
+    <div class="grid">
+      <div class="card">
+        <img src="img/integrante1.jpg" alt="Integrante 1">
+        <p><strong>Mejía</strong></p>
+      </div>
+      <div class="card">
+        <img src="img/integrante2.jpg" alt="Integrante 2">
+        <p><strong>Guevara</strong></p>
+      </div>
+      <div class="card">
+        <img src="img/integrante3.jpg" alt="Integrante 3">
+        <p><strong>López</strong></p>
+      </div>
+      <div class="card">
+        <img src="img/integrante4.jpg" alt="Integrante 4">
+        <p><strong>Aguiñada</strong></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel">
+    <h3>Panel de Control IoT</h3>
+    <div class="estado">
+      <p><b>Distancia:</b> <span id="distancia">--</span> cm</p>
+      <p><b>Modo:</b> <span id="modo">auto</span></p>
+      <p><b>Acción:</b> <span id="accion">detener</span></p>
+    </div>
+
+    <div class="controles">
+      <button id="auto">Modo Automático</button>
+      <button id="manual">Modo Manual</button>
+      <button id="izquierda">Girar Izquierda</button>
+      <button id="derecha">Girar Derecha</button>
+      <button id="detener">Detener</button>
+    </div>
+  </section>
+
+  <footer>
+    <p>www.semita.sv — Facultad de Ingeniería EAI441</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
