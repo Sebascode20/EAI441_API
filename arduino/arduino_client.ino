@@ -6,7 +6,7 @@ char pass[] = "andre_2010";
 
 // ⚠️ CAMBIA ESTA IP POR LA IP DE TU PC EN LA RED WiFi
 // Ejecuta "ipconfig" en CMD/PowerShell y busca la IP en la red WiFi
-const char SERVER_IP[] = "192.168.1.100"; // ← Cambia esto
+const char SERVER_IP[] = "192.168.7.203"; // ← Cambia esto
 const int SERVER_PORT = 3000;
 
 const int trigPin = 10;
